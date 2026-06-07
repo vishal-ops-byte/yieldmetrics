@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Smooth transitions for premium feel */
+button,
+a,
+input,
+select {
+  transition: all 300ms ease-in-out;
+}
+
+/* Card hover effects - lift on hover */
+.card-hover {
+  transition: transform 300ms ease-in-out, box-shadow 300ms ease-in-out;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Button active states */
+button:active {
+  transform: scale(0.98);
+}
+
+button:focus {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+/* Input focus states */
+input:focus,
+select:focus {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+/* Smooth fade animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 400ms ease-in-out;
+}
+
+/* Chart responsive sizing */
+.chart-container {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+}
